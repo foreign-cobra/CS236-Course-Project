@@ -7,6 +7,11 @@ This project uses PostgreSQL in Docker Desktop and a Streamlit UI. Run the comma
 1. Start Docker Desktop in Windows and wait until it is fully active.
 2. In Docker Desktop, open **Settings > Resources > WSL Integration** and enable integration for **Ubuntu-24.04**.
 3. Please run version Ubuntu 24.04 using a WSL. 
+
+   ```bash
+   wsl -d Ubuntu-24.04
+   ```
+
 4. In your WSL, copy `.env.example` to `.env` and replace DB_PASSWORD with your own local password. `.env` should not be committed to Git. 
 
    ```bash
